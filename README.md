@@ -65,10 +65,14 @@ Moving the cutoff to 72.5% flips the national result to ethanol-favorable and do
 | GO | 6 | 2 | 2 | 0 |
 | MG | 6 | 2 | 2 | 0 |
 | BA | 6 | 0 | 2 | +2 |
+| AM | 6 | 0 | 1 | +1 |
+| PI | 6 | 0 | 1 | +1 |
+| RR | 2 | 0 | 1 | +1 |
+| SC | 6 | 0 | 1 | +1 |
+| SE | 6 | 0 | 1 | +1 |
 
-*Showing states affected under either cutoff. AC gains the most (+4), it sat just above 0.70 all along.*
+*All 14 states with at least one low month under either cutoff. AC gains the most (+4) — it sat just above 0.70 all along, so a small threshold change flips it.*
 
----
 
 ## Main Takeaway
 
