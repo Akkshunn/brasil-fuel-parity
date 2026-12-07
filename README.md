@@ -10,12 +10,12 @@ The common rule of thumb in Brazil is that ethanol is worth it when its price is
 
 ## Data Source
 
-**National Agency of Petroleum, Natural Gas and Biofuels (ANP)** — Ministry of Mines and Energy, Brazil
+**National Agency of Petroleum, Natural Gas and Biofuels (ANP)** : Ministry of Mines and Energy, Brazil
 [https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis](https://www.gov.br/anp)
 
 - Dataset: Retail fuel prices, 1st semester 2026 (January–June)
 - Products analysed: Ethanol (ETANOL) and Regular Gasoline (GASOLINA)
-- Coverage: 27 Brazilian states
+- Coverage: 26 Brazilian states and DF
 
 ---
 
@@ -33,17 +33,17 @@ The common rule of thumb in Brazil is that ethanol is worth it when its price is
 ## Key Findings
 
 ### SQ1 — National Parity
-Median ethanol R$ 4.69/L, median gasoline R$ 6.54/L. National parity was **71.7%** — above the 70% line, so nationally ethanol was *not* worth buying over the full semester.
+Median ethanol R$ 4.69/L, median gasoline R$ 6.54/L. National parity was **71.7%** : above the 70% line, so nationally ethanol was *not* worth buying over the full semester.
 
 ![Retail price distribution: ethanol vs gasoline](images/retail_price_distribution.png)
 
-### SQ2 — Parity by State
+### SQ2 : Parity by State
 Only **4 of 27 states** were at or below 70% on a semester median basis: MS (66.3%), SP (67.1%), MT (68.7%), PR (69.5%).
 
 ![Ethanol/gasoline parity by state](images/ethanol_gasoline_price_parity_by_state.png)
 
 ### SQ3 — Parity Over Time
-Nationally, weekly parity peaked near 0.757 in mid-February, crossed below 0.70 in the week ending 17 May, and stayed below through June (~0.665) — 8 straight weeks with no rebound.
+Nationally, weekly parity peaked near 0.757 in mid-February, crossed below 0.70 in the week ending 17 May, and stayed below through June (~0.665) :  8 straight weeks with no rebound.
 
 ![Weekly parity fluctuation](images/weekly_parity_fluctuation.png)
 
@@ -54,18 +54,32 @@ By state, 7 states crossed below 0.70 at some point (MS all 6 months; SP from Ma
 ### SQ4 — Sensitivity to the Cutoff
 Moving the cutoff to 72.5% flips the national result to ethanol-favorable and doubles the qualifying state count from 4 to 8 (adding RR, AC, GO, MG). The headline conclusion is sensitive to the exact threshold chosen.
 
+| State | Valid months | Low months (0.70) | Low months (0.725) | Added |
+|-------|:---:|:---:|:---:|:---:|
+| MS | 6 | 6 | 6 | 0 |
+| MT | 6 | 3 | 6 | +3 |
+| PR | 6 | 3 | 6 | +3 |
+| SP | 6 | 4 | 5 | +1 |
+| AC | 5 | 0 | 4 | +4 |
+| DF | 6 | 2 | 2 | 0 |
+| GO | 6 | 2 | 2 | 0 |
+| MG | 6 | 2 | 2 | 0 |
+| BA | 6 | 0 | 2 | +2 |
+
+*Showing states affected under either cutoff. AC gains the most (+4), it sat just above 0.70 all along.*
+
 ---
 
 ## Main Takeaway
 
-> Nationally, ethanol was not worth buying in the first half of 2026 under the 70% rule. But 4 states were ethanol-favorable all semester (MS, SP, MT, PR), 3 more became favorable in May–June (GO, DF, MG), and once parity crossed below 0.70 — nationally or by state — it stayed there with no rebounds. The trend was moving in ethanol's favour as the semester ended.
+> Nationally, ethanol was not worth buying in the first half of 2026 under the 70% rule. But 4 states were ethanol-favorable all semester (MS, SP, MT, PR), 3 more became favorable in May–June (GO, DF, MG), and once parity crossed below 0.70, nationally or by state , it stayed there with no rebounds. The trend was moving in ethanol's favour as the semester ended.
 
 ---
 
 ## Limitations & Assumptions
 
 - **Causes are not analysed.** This project reports *what* happened and *when*, not *why*. It does not explain price movements (harvest timing, taxes, local supply) or forecast future parity.
-- **Low-sample states.** Some states have very few readings — AP had only 22 ethanol readings across the semester, so its figures are unreliable and treated with caution.
+- **Low-sample states.** Some states have very few readings: AP had only 22 ethanol readings across the semester, so its figures are unreliable and treated with caution.
 - **The 30-reading rule is a chosen threshold.** State-months with fewer than 30 readings per fuel were dropped (11 of 162). This is a judgement call to keep medians reliable, not an official standard.
 - **Median, not mean.** Retail prices have outliers, so medians are used throughout. Semester medians and monthly medians answer different questions and are not directly comparable.
 - **Scope is deliberately narrow.** Only ethanol and gasoline retail prices are analysed. Diesel, GNV, wholesale prices, and additized gasoline are excluded.
