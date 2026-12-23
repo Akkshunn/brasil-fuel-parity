@@ -10,8 +10,9 @@ The common rule of thumb in Brazil is that ethanol is worth it when its price is
 
 ## Data Source
 
-**National Agency of Petroleum, Natural Gas and Biofuels (ANP)** : Ministry of Mines and Energy, Brazil
-[https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis](https://www.gov.br/anp)
+**National Agency of Petroleum, Natural Gas and Biofuels (ANP)** : Ministry of Mines and Energy, Brazil [ANP historical fuel price data](https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis)
+
+The raw data is not included in this repo because of its size. To rerun the notebook, download [1º semestre de 2026](https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsas/ca/ca-2026-01.zip) under "Combustíveis automotivos", unzip it, and save the CSV as `data/anp_2026_h1.csv`.
 
 - Dataset: Retail fuel prices, 1st semester 2026 (January–June)
 - Products analysed: Ethanol (ETANOL) and Regular Gasoline (GASOLINA)
@@ -76,7 +77,7 @@ Moving the cutoff to 72.5% flips the national result to ethanol-favorable and do
 
 ## Main Takeaway
 
-> Nationally, ethanol was not worth buying in the first half of 2026 under the 70% rule. But 4 states were ethanol-favorable all semester (MS, SP, MT, PR), 3 more became favorable in May–June (GO, DF, MG), and once parity crossed below 0.70, nationally or by state , it stayed there with no rebounds. The trend was moving in ethanol's favour as the semester ended.
+> Nationally, ethanol was not worth buying in the first half of 2026 under the 70% rule. MS was ethanol-favorable in every month. SP joined from March, MT and PR from April, and GO, DF and MG from May. SP, MT and PR were below 0.70 on their semester median, but not in every month. And once parity crossed below 0.70, nationally or by state, it stayed there with no rebounds. The trend was moving in ethanol's favour as the semester ended.
 
 ---
 
