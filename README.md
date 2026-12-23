@@ -111,7 +111,7 @@ Moving the cutoff to 72.5% flips the national result to ethanol-favorable and do
 ```
 brasil-fuel-parity/
 ├── data/
-│   └── Preços semestrais - AUTOMOTIVOS_2026.01.csv   # raw ANP data
+│   └── anp_2026_h1.csv   # not included, download from ANP
 ├── images/
 │   ├── retail_price_distribution.png
 │   ├── ethanol_gasoline_price_parity_by_state.png
